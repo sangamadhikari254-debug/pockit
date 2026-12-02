@@ -277,9 +277,10 @@ h1 em {
 /* Products Grid */
 .products-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
-  margin-top: 46px;
+  max-width: 1000px;
+  margin: 46px auto 0;
 }
 .product-card {
   background: rgba(234, 224, 205, 0.92);
@@ -721,14 +722,16 @@ footer small { font-size: 10px; letter-spacing: 1.5px; color: #b8ae9f; }
 .product-detail-stack { margin-top: 62px; display: grid; gap: 26px; }
 .product-detail {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(280px, .9fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: clamp(24px, 5vw, 64px);
   align-items: center;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
   padding: clamp(24px, 4vw, 46px);
   border: 1px solid var(--line);
   background: rgba(234, 224, 205, .88);
 }
-.product-detail:nth-child(even) .detail-image-wrap { order: 2; }
 .detail-image-wrap { min-width: 0; }
 .detail-image {
   width: 100%;
@@ -1218,8 +1221,7 @@ header nav a:hover::after { right: 0; }
 
     <div class="products-grid">
       <article class="product-card">
-        <img class="product-image" src="assets/sajilo-pod-mp3.png" alt="Compact matte-black keychain MP3 player concept with playback buttons and headphone port">
-        <div>
+<div>
           <span class="product-badge sans">Custom MP3 Player</span>
           <div class="product-num sans">01 / AUDIO</div>
           <h3>Sajilo Pod</h3>
@@ -1243,8 +1245,7 @@ header nav a:hover::after { right: 0; }
 
 
       <article class="product-card">
-        <img class="product-image" src="assets/sajilo-link-nfc-cards.png" alt="Matte-black customizable NFC business cards with tap symbol and QR code">
-        <div>
+<div>
           <span class="product-badge sans">Smart NFC Card</span>
           <div class="product-num sans">02 / CONNECT</div>
           <h3>Sajilo Link</h3>
@@ -1288,10 +1289,7 @@ header nav a:hover::after { right: 0; }
           </ul>
           <p class="detail-note">A practical companion for commutes, study sessions and journeys around Nepal.</p>
         </div>
-        <div class="detail-image-wrap">
-          <img class="detail-image" src="assets/sajilo-pod-mp3.png" alt="Sajilo Pod-inspired compact matte-black screenless MP3 player">
-        </div>
-      </article>
+</article>
 
       <article class="product-detail" id="sajilo-link-details">
         <div class="detail-copy">
@@ -1315,10 +1313,7 @@ header nav a:hover::after { right: 0; }
           </ul>
           <p class="detail-note">The NFC chip usually stores a short link, not every photo or file itself. Internet access may be needed to open online destinations.</p>
         </div>
-        <div class="detail-image-wrap">
-          <img class="detail-image" src="assets/sajilo-link-nfc-cards.png" alt="Matte-black NFC business cards with a tap symbol and QR code">
-        </div>
-      </article>
+</article>
 
 
     </div>
